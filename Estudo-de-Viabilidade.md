@@ -12,7 +12,15 @@ A solução apresenta uma abordagem simples, sucinta e intuitiva sobre o conteú
 
 ## Viabilidade Operacional
 
-Levando e consideração cada aspecto das solução proposta, foi realizado um estudo operacional, e chegou-se à conclusão de que o sistema até poderia ter uma nota maior para melhor consideração de fatores, mas a nota positiva é um bom sinal para a implementação; a solução proposta foi submetida a análises em diferentes aspectos: performance, informação, economia, controle, eficiência e serviços. As notas variam de acordo com a relação abaixo seguindo o padrão Aspecto - Nota; Performance - 1; Informação - 3; Economia - 1; Controle - 7; Eficiência - 9; Serviços - 7; FINAL - 28;
+Levando e consideração cada aspecto das solução proposta, foi realizado um estudo operacional, e chegou-se à conclusão de que o sistema até poderia ter uma nota maior para melhor consideração de fatores, mas a nota positiva é um bom sinal para a implementação; a solução proposta foi submetida a análises em diferentes aspectos: performance, informação, economia, controle, eficiência e serviços. As notas variam de acordo com a relação abaixo seguindo o padrão 
+* Aspecto - Nota; 
+* Performance - 1; 
+* Informação - 3; 
+* Economia - 1; 
+* Controle - 7; 
+* Eficiência - 9; 
+* Serviços - 7; 
+* FINAL - 28;
 
 ## Viabilidade Técnica
 
@@ -27,12 +35,49 @@ Custos envolvidos
 * Manutenção do Software;
 * Salário dos desenvolvedores;
 * Utilização dos Equipamentos;
+
 Benefícios envolvidos
 * Menor chance de erros em contabilidade;
 * Registro de mais dados (como fotos);
 * Velocidade de processamento;
+
 Assim, com os dados do ROI (66%, 2,12 anos de retorno) a alternativa foi julgada aceitável e economicamente viável.
 
 ## Viabilidade de Cronograma
 
+* Mês
+  + Atividades
+* Julho
+  + Projetos e Discussões com cliente
+* Agosto
+  + Início de estudos sobre tecnologias
+* Setembro
+  + Implementação banco de dados
+  + Início de projeto de base de interface
+* Outubro
+  + Interface Base
+  + Cadastro de Clientes
+* Novembro
+  + Cadastro de Serviços
+  + Modificação de clientes
+* Dezembro
+  + Modificação de serviços
+  + Acesso ao Sistema
+* Janeiro
+  + Financeiro
+  + Arquivamento
+  + Relatórios
+* Fevereiro
+  + Consulta
+  + Testes
+  + Entrega de Protótipo
 
+## Análise Alternativa
+
+A relação abaixo apresenta os resultados obtidos nos estudos de viabilidade para cada uma das alternativas. Cada estudo recebeu um peso conforme sua importância para o cliente.
+* Viabilidade - Peso - Nota
+* Operacional - 20% - 8
+* Técnica - 35% - 8
+* Econômica - 35% - 9
+* Cronograma - 10% - 9
+* Total - 100% - 8,45
