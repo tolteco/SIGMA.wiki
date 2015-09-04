@@ -1,1 +1,1 @@
-Seguir para:
+[SEM PÁGINA INICIAL]
